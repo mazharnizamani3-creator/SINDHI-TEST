@@ -1,0 +1,194 @@
+[
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 1,
+    "section": "Life Science",
+    "title": "Cellular Organization",
+    "summary": "A cell is the smallest unit that performs the basic activities of life. Organisms may be unicellular or multicellular.",
+    "coreIdeas": [
+      "Cell membrane controls movement of substances; cytoplasm is where many reactions occur; nucleus contains DNA; mitochondria release usable energy.",
+      "Plant cells usually have a cell wall, chloroplasts in green parts and a large central vacuole. Animal cells do not have a cell wall or chloroplasts.",
+      "In multicellular organisms: cells form tissues, tissues form organs, organs form organ systems, and organ systems form an organism."
+    ],
+    "model": "Cell -> Tissue -> Organ -> Organ system -> Organism",
+    "activity": "Observe onion epidermis under a microscope with teacher supervision. Draw rectangular cells and label cell wall, cytoplasm and nucleus.",
+    "selfCheck": "What is the difference between a cell and a tissue? Name two structures typical of plant cells."
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 2,
+    "section": "Life Science",
+    "title": "Reproduction in Plants",
+    "summary": "Plants reproduce sexually through flowers and seeds, and asexually through vegetative parts such as stems, roots and leaves.",
+    "coreIdeas": [
+      "Stamen is the male flower part (anther and filament). Carpel/pistil is the female part (stigma, style and ovary).",
+      "Pollination is transfer of pollen from anther to stigma. Fertilisation is the joining of male and female sex cells.",
+      "After fertilisation, an ovule develops into a seed and the ovary often develops into a fruit. Germination needs water, oxygen and a suitable temperature."
+    ],
+    "model": "Anther -> Pollen -> Stigma -> Style -> Ovary / ovule",
+    "activity": "Place gram seeds on moist cotton in a ventilated container. Keep another batch dry as a comparison and observe for 4–7 days.",
+    "selfCheck": "How are pollination and fertilisation different? List three conditions needed for germination."
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 3,
+    "section": "Life Science",
+    "title": "Balanced Diet",
+    "summary": "A balanced diet supplies carbohydrates, proteins, fats, vitamins, minerals, fibre and water in suitable amounts for energy, growth, repair and regulation.",
+    "coreIdeas": [
+      "Carbohydrates are a major energy source; proteins support growth and tissue repair; fats store energy and help absorb some vitamins.",
+      "Iron is needed for haemoglobin; calcium supports bones and teeth; vitamin C supports tissue repair.",
+      "Water supports transport and temperature control. Fibre helps normal bowel movement."
+    ],
+    "model": "Carbohydrates + Proteins + Fats + Vitamins + Minerals + Water + Fibre",
+    "activity": "Compare nutrition labels on two packaged foods (serving size, energy, sugar, protein, fibre and salt).",
+    "selfCheck": "Why is a balanced diet better than eating only one type of food? Name two functions of protein."
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 4,
+    "section": "Life Science",
+    "title": "Human Digestive System",
+    "summary": "Digestion breaks large food molecules into smaller soluble molecules that can be absorbed into the blood and used by the body.",
+    "coreIdeas": [
+      "Mouth: teeth break food and saliva begins starch digestion. Oesophagus moves food by peristalsis.",
+      "Stomach churns food and mixes it with acid and enzymes. Small intestine completes much digestion and absorbs nutrients through villi.",
+      "Large intestine absorbs remaining water and salts. Liver makes bile; gallbladder stores it; pancreas releases digestive enzymes."
+    ],
+    "model": "Mouth -> Oesophagus -> Stomach -> Small intestine -> Large intestine -> Rectum -> Anus",
+    "activity": "Use a labelled poster or model to trace a food particle from mouth to anus and explain each organ's role.",
+    "selfCheck": "Where does most nutrient absorption occur? What is the role of villi?"
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 5,
+    "section": "Physical Science",
+    "title": "Matter as Particles",
+    "summary": "Matter has mass and occupies space. It is made of tiny particles whose spacing and movement explain solids, liquids and gases.",
+    "coreIdeas": [
+      "Solids: particles are close and vibrate in fixed positions; fixed shape and volume.",
+      "Liquids: particles remain close but slide past each other; flow and take container shape.",
+      "Gases: particles are far apart and move freely; fill available space. Heating increases particle motion."
+    ],
+    "model": "Solid (tightly packed) | Liquid (close / mobile) | Gas (widely spaced)",
+    "activity": "Put one drop of food colouring into still water without stirring and watch it spread (diffusion).",
+    "selfCheck": "Why does a gas fill its container? Which state has a fixed volume but no fixed shape?"
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 6,
+    "section": "Physical Science",
+    "title": "Elements and Compounds",
+    "summary": "An element contains one type of atom. A compound contains atoms of different elements chemically joined in a fixed ratio.",
+    "coreIdeas": [
+      "Symbols identify elements: H for hydrogen, O for oxygen, C for carbon, Fe for iron.",
+      "Water is H2O (2 H + 1 O). Carbon dioxide is CO2 (1 C + 2 O).",
+      "A compound has properties different from the elements that form it and cannot be separated by simple physical methods."
+    ],
+    "model": "H2O: 2 H + 1 O | CO2: 1 C + 2 O | NaCl: Na + Cl",
+    "activity": "Use coloured paper circles or modelling clay to build water and carbon dioxide models.",
+    "selfCheck": "How is a compound different from a mixture? What does the small 2 mean in H2O?"
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 7,
+    "section": "Physical Science",
+    "title": "Mixtures",
+    "summary": "A mixture contains two or more substances physically combined. Its components keep their properties and can often be separated physically.",
+    "coreIdeas": [
+      "A solution is a homogeneous mixture: solute dissolves in solvent (e.g., salt water).",
+      "A heterogeneous mixture is not uniform throughout (e.g., sand in water).",
+      "Filtration separates insoluble solids; evaporation recovers dissolved solids; sieving separates sizes; magnets separate magnetic materials."
+    ],
+    "model": "Sand + Salt + Water -> Filtration -> Sand (residue) + Salt water -> Evaporation -> Salt crystals",
+    "activity": "Mix sand and salt with water. Filter to remove sand, then under teacher supervision evaporate the filtrate to recover salt.",
+    "selfCheck": "Can filtration remove dissolved salt from water? Which method can recover salt?"
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 8,
+    "section": "Physical Science",
+    "title": "Energy",
+    "summary": "Energy is the ability to do work or cause change. It can be transferred and transformed from one form to another.",
+    "coreIdeas": [
+      "Forms include kinetic, potential, chemical, thermal, electrical, light and sound energy.",
+      "A torch changes chemical energy in a battery to electrical energy, then light and thermal energy.",
+      "Energy is conserved: it is not created or destroyed in ordinary transfers."
+    ],
+    "model": "Chemical (battery) -> Electrical (circuit) -> Light + Thermal energy",
+    "activity": "Use a small battery, bulb and wires to show chemical energy becoming light and heat (low-voltage only).",
+    "selfCheck": "Describe two energy transformations in daily life. What does conservation of energy mean?"
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 9,
+    "section": "Physical Science",
+    "title": "Electricity",
+    "summary": "Electric current is the rate of flow of electric charge. A complete conducting path is needed for current to flow.",
+    "coreIdeas": [
+      "Conductors (like copper) allow charge to move easily; insulators (like rubber) resist charge movement.",
+      "A simple circuit has a cell, wires, a load (bulb) and a switch. A closed switch completes the path.",
+      "Series circuits have one path; parallel circuits have separate branches (household wiring is parallel)."
+    ],
+    "model": "Cell (+) -> Wire -> Switch -> Bulb -> Cell (-)",
+    "activity": "Build a simple circuit using a small battery, insulated wires and a bulb. Never use mains electricity.",
+    "selfCheck": "What is the difference between an open and closed circuit? Why are household devices connected in parallel?"
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 10,
+    "section": "Physical Science",
+    "title": "Magnetism",
+    "summary": "A magnet creates a magnetic field around it. Magnetic forces are strongest near its poles. Like poles repel and unlike poles attract.",
+    "coreIdeas": [
+      "Common magnetic materials include iron, nickel, cobalt and many steels.",
+      "A freely suspended bar magnet tends to point north–south.",
+      "Magnetic fields are represented by field lines (a model, not visible threads)."
+    ],
+    "model": "North pole -> Magnetic field region -> South pole",
+    "activity": "Place a bar magnet under paper and sprinkle iron filings carefully with teacher supervision to observe the pattern.",
+    "selfCheck": "What happens when two north poles are brought together? Where is a bar magnet's field strongest?"
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 11,
+    "section": "Technology",
+    "title": "Technology in Everyday Life",
+    "summary": "Technology applies knowledge, tools and processes to solve practical problems.",
+    "coreIdeas": [
+      "Science explains natural phenomena; technology applies knowledge to design useful products.",
+      "Technology improves health, learning, safety and communication, but can create pollution, waste and privacy risks.",
+      "Design cycle: identify a problem, plan, build, test, improve and communicate."
+    ],
+    "model": "Problem -> Plan -> Build -> Test -> Improve",
+    "activity": "Make a simple water-filter model using cloth, gravel and sand. Do not drink the filtered water.",
+    "selfCheck": "Why is clear water not always safe to drink? List one benefit and one risk of technology."
+  },
+  {
+    "category": "General Science (6–8)",
+    "grade": "Class 6",
+    "chapter": 12,
+    "section": "Earth & Space",
+    "title": "Solar System",
+    "summary": "The Solar System contains the Sun and objects held by its gravity, including eight planets, dwarf planets, moons, asteroids and comets.",
+    "coreIdeas": [
+      "Planets in order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.",
+      "Earth's rotation causes day and night. Earth's revolution around the Sun takes about one year.",
+      "Moon's phases are caused by the changing view of its sunlit half. Eclipses occur when Sun, Earth and Moon line up."
+    ],
+    "model": "Sun -> Mercury -> Venus -> Earth -> Mars -> Jupiter -> Saturn -> Uranus -> Neptune",
+    "activity": "Create a scale model of the planet order using balls or paper circles.",
+    "selfCheck": "Name the eight planets in order. What causes day and night?"
+  }
+]
