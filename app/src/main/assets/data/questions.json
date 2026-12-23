@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1001,
+    "subjectId": "GENERAL_KNOWLEDGE",
+    "categoryId": "STS",
+    "questionSd": "سنڌو درياءُ پاڪستان جي ڪهڙي سمنڊ ۾ ڇوڙ ڪري ٿو؟",
+    "questionEn": "Into which sea does the Indus River empty in Pakistan?",
+    "optionASd": "بحيره عرب (Arabian Sea)",
+    "optionBSd": "بحيره احمر (Red Sea)",
+    "optionCSd": "خليج بنگال",
+    "optionDSd": "بحيره اسود",
+    "optionAEn": "Arabian Sea",
+    "optionBEn": "Red Sea",
+    "optionCEn": "Bay of Bengal",
+    "optionDEn": "Black Sea",
+    "correctIndex": 0,
+    "explanationSd": "وضاحت: سنڌو درياءُ سڄي پاڪستان مان وهندو ٺٽي ويجهو بحيره عرب ۾ ڇوڙ ڪري ٿو.",
+    "explanationEn": "Explanation: The Indus River flows across Pakistan and empties into the Arabian Sea near Thatta/Keti Bunder.",
+    "isPastPaper": true,
+    "pastPaperYear": 2024
+  },
+  {
+    "id": 1002,
+    "subjectId": "SINDHI",
+    "categoryId": "SPSC",
+    "questionSd": "مڪلي جو قبرستان سنڌ جي ڪهڙي ضلعي ۾ واقع آهي؟",
+    "questionEn": "In which district of Sindh is Makli Necropolis located?",
+    "optionASd": "حيدرآباد",
+    "optionBSd": "ٺٽو",
+    "optionCSd": "بدين",
+    "optionDSd": "ڄامشورو",
+    "optionAEn": "Hyderabad",
+    "optionBEn": "Thatta",
+    "optionCEn": "Badin",
+    "optionDEn": "Jamshoro",
+    "correctIndex": 1,
+    "explanationSd": "وضاحت: مڪلي جو تاريخي قبرستان ٺٽي ضلعي ۾ واقع آهي ۽ UNESCO جو عالمي ورثو آهي.",
+    "explanationEn": "Explanation: Makli Necropolis is a UNESCO World Heritage Site situated in Thatta district.",
+    "isPastPaper": true,
+    "pastPaperYear": 2023
+  }
+]

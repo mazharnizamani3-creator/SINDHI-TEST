@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "releaseDate": "2026-12-22",
+  "headlineSd": "سنڌ ٽيسٽ تياري v1.0.0 جون نيون سهولتون",
+  "headlineEn": "What's New in Sindh Test Tayari v1.0.0",
+  "announcements": [
+    {
+      "titleSd": "وڊيو ليڪچرز سيڪشن شامل ڪيو ويو",
+      "titleEn": "New Video Lectures Section",
+      "bodySd": "مضمونن موجب وڊيو ليڪچرز ڏسو، YouTube پلئير ۾ هلايو ۽ مڪمل ٿيل ليڪچر تي نشان لڳايو.",
+      "bodyEn": "Browse subject-wise video lectures, play directly in-app or on YouTube, and track watched progress."
+    },
+    {
+      "titleSd": "AI استاد ۽ لامحدود سوال",
+      "titleEn": "Gemini AI Tutor & MCQ Generator",
+      "bodySd": "سيٽنگز ۾ پنهنجي مفت Gemini API Key لڳائي AI استاد، تفصيلي وضاحتون ۽ نوان MCQs حاصل ڪريو.",
+      "bodyEn": "Add your free Gemini API key in Settings to unlock AI Ustad chat, smart breakdowns, and fresh MCQs."
+    },
+    {
+      "titleSd": "ماڊيولر JSON ۽ Admin پينل",
+      "titleEn": "Modular JSON & Admin Content Manager",
+      "bodySd": "سيٽنگز مان Admin پينل (PIN: 1234) ذريعي نوان ليڪچرز يا MCQs شامل ڪريو ۽ JSON ايڪسپورٽ ڪريو.",
+      "bodyEn": "Add new lectures or MCQs from Settings → Admin (PIN: 1234) and export updated JSON for GitHub."
+    }
+  ]
+}

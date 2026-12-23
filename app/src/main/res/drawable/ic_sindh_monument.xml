@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="200dp"
+    android:viewportWidth="360"
+    android:viewportHeight="200">
+    <!-- Far back mist domes -->
+    <path
+        android:fillColor="#40C9A46B"
+        android:pathData="M0,152 Q40,120 75,140 Q120,100 180,92 Q240,100 285,140 Q320,120 360,152 L360,200 L0,200 Z" />
+    <!-- Outer rampart towers left & right -->
+    <path
+        android:fillColor="#B07A48"
+        android:pathData="M18,118 L48,118 L52,195 L14,195 Z" />
+    <path
+        android:fillColor="#916036"
+        android:pathData="M312,118 L342,118 L346,195 L308,195 Z" />
+    <!-- Battlements on side towers -->
+    <path
+        android:fillColor="#C6925A"
+        android:pathData="M16,110 h8 v8 h-8 z M29,110 h8 v8 h-8 z M42,110 h8 v8 h-8 z M310,110 h8 v8 h-8 z M323,110 h8 v8 h-8 z M336,110 h8 v8 h-8 z" />
+    <!-- Main fort facade wall -->
+    <path
+        android:fillColor="#C8935B"
+        android:pathData="M48,108 L312,108 L312,195 L48,195 Z" />
+    <!-- Darker sandstone band shadow -->
+    <path
+        android:fillColor="#AD7744"
+        android:pathData="M48,136 L312,136 L312,146 L48,146 Z" />
+    <path
+        android:fillColor="#A06B3A"
+        android:pathData="M48,108 L312,108 L312,116 L48,116 Z" />
+    <!-- Center raised pavilion -->
+    <path
+        android:fillColor="#D8A76E"
+        android:pathData="M116,74 L244,74 L244,195 L116,195 Z" />
+    <!-- Center grand dome (Makli / heritage style) -->
+    <path
+        android:fillColor="#E5B97F"
+        android:pathData="M142,74 C142,36 164,22 180,14 C196,22 218,36 218,74 Z" />
+    <path
+        android:fillColor="#B9824D"
+        android:pathData="M180,14 C196,22 218,36 218,74 L180,74 Z" />
+    <!-- Dome finial spire -->
+    <path
+        android:fillColor="#F5C542"
+        android:pathData="M178.5,2 L181.5,2 L181.5,16 L178.5,16 Z" />
+    <path
+        android:fillColor="#F5C542"
+        android:pathData="M180,5 A3.5,3.5 0 1,0 180,12 A3.5,3.5 0 1,0 180,5 Z" />
+    <!-- Small side domes -->
+    <path
+        android:fillColor="#D9A86D"
+        android:pathData="M68,108 C68,86 81,76 92,70 C103,76 116,86 116,108 Z" />
+    <path
+        android:fillColor="#D9A86D"
+        android:pathData="M244,108 C244,86 257,76 268,70 C279,76 292,86 292,108 Z" />
+    <!-- Grand central archway -->
+    <path
+        android:fillColor="#4D311A"
+        android:pathData="M152,195 L152,134 Q152,106 180,98 Q208,106 208,134 L208,195 Z" />
+    <!-- Inner golden lit arch frame -->
+    <path
+        android:fillColor="#6A4222"
+        android:pathData="M160,195 L160,138 Q160,116 180,109 Q200,116 200,138 L200,195 Z" />
+    <path
+        android:fillColor="#2D1B0E"
+        android:pathData="M166,195 L166,144 Q166,127 180,121 Q194,127 194,144 L194,195 Z" />
+    <!-- Side arches left -->
+    <path
+        android:fillColor="#5C3A1E"
+        android:pathData="M66,185 L66,156 Q66,146 78,142 Q90,146 90,156 L90,185 Z" />
+    <path
+        android:fillColor="#5C3A1E"
+        android:pathData="M98,185 L98,156 Q98,146 110,142 Q122,146 122,156 L122,185 Z" />
+    <path
+        android:fillColor="#5C3A1E"
+        android:pathData="M66,133 L66,120 Q66,115 76,112 Q86,115 86,120 L86,133 Z" />
+    <path
+        android:fillColor="#5C3A1E"
+        android:pathData="M98,133 L98,120 Q98,115 108,112 Q118,115 118,120 L118,133 Z" />
+    <!-- Side arches right -->
+    <path
+        android:fillColor="#5C3A1E"
+        android:pathData="M238,185 L238,156 Q238,146 250,142 Q262,146 262,156 L262,185 Z" />
+    <path
+        android:fillColor="#5C3A1E"
+        android:pathData="M270,185 L270,156 Q270,146 282,142 Q294,146 294,156 L294,185 Z" />
+    <path
+        android:fillColor="#5C3A1E"
+        android:pathData="M242,133 L242,120 Q242,115 252,112 Q262,115 262,120 L262,133 Z" />
+    <path
+        android:fillColor="#5C3A1E"
+        android:pathData="M274,133 L274,120 Q274,115 284,112 Q294,115 294,120 L294,133 Z" />
+    <!-- Corner minarets/turrets -->
+    <path
+        android:fillColor="#E0B276"
+        android:pathData="M116,58 L130,58 L130,74 L116,74 Z M230,58 L244,58 L244,74 L230,74 Z" />
+    <path
+        android:fillColor="#F5C542"
+        android:pathData="M116,58 Q123,44 130,58 Z M230,58 Q237,44 244,58 Z" />
+    <!-- Foreground wall parapet -->
+    <path
+        android:fillColor="#8C592F"
+        android:pathData="M0,182 L360,182 L360,200 L0,200 Z" />
+</vector>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="26dp"
+    android:viewportWidth="36"
+    android:viewportHeight="26">
+    <!-- Base rounded white stripe on left + emerald field -->
+    <path
+        android:fillColor="#01411C"
+        android:pathData="M0,0 h36 v26 h-36 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,0 h9.5 v26 h-9.5 z" />
+    <!-- Crescent -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24.2,6.2 A7.2,7.2 0 1,0 24.2,19.8 A5.8,5.8 0 1,1 24.2,6.2 Z" />
+    <!-- Star -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26.5,8.2 L27.3,10.5 L29.7,10.6 L27.8,12 L28.5,14.3 L26.5,12.9 L24.5,14.3 L25.2,12 L23.3,10.6 L25.7,10.5 Z" />
+</vector>

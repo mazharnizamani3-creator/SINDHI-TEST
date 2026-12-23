@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="112dp"
+    android:viewportWidth="128"
+    android:viewportHeight="112">
+    <!-- Bottom blue book -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M18,79 L98,71 L112,84 L32,94 Z" />
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M18,79 L32,94 L32,102 L18,88 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,94 L112,84 L112,92 L32,102 Z" />
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M32,96 L112,86 L112,89 L32,99 Z" />
+
+    <!-- Middle orange/amber book -->
+    <path
+        android:fillColor="#EF6C00"
+        android:pathData="M24,62 L94,55 L106,67 L36,76 Z" />
+    <path
+        android:fillColor="#BF360C"
+        android:pathData="M24,62 L36,76 L36,84 L24,70 Z" />
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M36,76 L106,67 L106,75 L36,84 Z" />
+
+    <!-- Top green book -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M28,47 L92,41 L102,52 L38,60 Z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M28,47 L38,60 L38,67 L28,54 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,60 L102,52 L102,59 L38,67 Z" />
+
+    <!-- Graduation Cap Base -->
+    <path
+        android:fillColor="#1F2933"
+        android:pathData="M42,32 L86,32 L86,46 Q64,53 42,46 Z" />
+    <!-- Graduation Cap Top Diamond -->
+    <path
+        android:fillColor="#2D3748"
+        android:pathData="M64,12 L114,27 L64,41 L14,27 Z" />
+    <path
+        android:fillColor="#1A202C"
+        android:pathData="M64,12 L114,27 L64,41 Z" />
+    <!-- Gold Button & Tassel -->
+    <path
+        android:fillColor="#F7D154"
+        android:pathData="M64,23 A3.5,3.5 0 1,0 64,30 A3.5,3.5 0 1,0 64,23 Z" />
+    <path
+        android:strokeWidth="2.8"
+        android:strokeColor="#F7D154"
+        android:pathData="M64,26.5 L98,32 L98,54" />
+    <path
+        android:fillColor="#F7D154"
+        android:pathData="M94,52 L102,52 L104,64 L92,64 Z" />
+</vector>

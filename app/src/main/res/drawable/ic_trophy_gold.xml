@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="120dp"
+    android:viewportWidth="140"
+    android:viewportHeight="120">
+    <!-- Left laurel branch -->
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#C89E2A"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M34,92 C20,76 20,50 34,32" />
+    <path
+        android:fillColor="#E9BA35"
+        android:pathData="M26,42 Q16,38 22,28 Q32,34 26,42 Z M21,58 Q10,54 16,44 Q26,50 21,58 Z M22,74 Q12,72 16,62 Q27,66 22,74 Z M29,88 Q20,88 22,77 Q33,80 29,88 Z" />
+    <!-- Right laurel branch -->
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#C89E2A"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M106,92 C120,76 120,50 106,32" />
+    <path
+        android:fillColor="#E9BA35"
+        android:pathData="M114,42 Q124,38 118,28 Q108,34 114,42 Z M119,58 Q130,54 124,44 Q114,50 119,58 Z M118,74 Q128,72 124,62 Q113,66 118,74 Z M111,88 Q120,88 118,77 Q107,80 111,88 Z" />
+    <!-- Trophy handles -->
+    <path
+        android:strokeWidth="5"
+        android:strokeColor="#E0A822"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M45,30 C28,30 28,58 49,59" />
+    <path
+        android:strokeWidth="5"
+        android:strokeColor="#E0A822"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M95,30 C112,30 112,58 91,59" />
+    <!-- Trophy cup body -->
+    <path
+        android:fillColor="#F5C542"
+        android:pathData="M42,20 L98,20 L94,54 C92,70 81,78 70,78 C59,78 48,70 46,54 Z" />
+    <!-- Highlight on cup -->
+    <path
+        android:fillColor="#FDE58A"
+        android:pathData="M48,22 L62,22 L60,55 C59,64 56,70 53,72 C49,68 47,62 46,54 Z" />
+    <!-- Deeper shade on right -->
+    <path
+        android:fillColor="#D99B16"
+        android:pathData="M78,22 L95,22 L92,54 C90,68 81,76 72,77 C77,70 80,62 80,54 Z" />
+    <!-- Top rim -->
+    <path
+        android:fillColor="#FFE999"
+        android:pathData="M39,16 L101,16 L99,23 L41,23 Z" />
+    <!-- Center star on cup -->
+    <path
+        android:fillColor="#FFF8D6"
+        android:pathData="M70,35 L73,43 L81,43.5 L74.5,48.5 L76.5,56.5 L70,52 L63.5,56.5 L65.5,48.5 L59,43.5 L67,43 Z" />
+    <!-- Stem -->
+    <path
+        android:fillColor="#D99B16"
+        android:pathData="M64,77 L76,77 L74,93 L66,93 Z" />
+    <path
+        android:fillColor="#F5C542"
+        android:pathData="M64,77 L70,77 L69,93 L66,93 Z" />
+    <!-- Pedestal -->
+    <path
+        android:fillColor="#E0A822"
+        android:pathData="M54,92 L86,92 L89,100 L51,100 Z" />
+    <path
+        android:fillColor="#6E470A"
+        android:pathData="M47,100 L93,100 L95,112 L45,112 Z" />
+    <path
+        android:fillColor="#F7D154"
+        android:pathData="M58,103 L82,103 L82,108 L58,108 Z" />
+</vector>

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sts-2024",
+    "categoryId": "STS",
+    "year": 2024,
+    "titleSd": "STS گريجوئيٽ ڪيٽيگري حل ٿيل پيپر 2024",
+    "titleEn": "STS Graduate Category Solved Paper 2024",
+    "totalMcqs": 100
+  },
+  {
+    "id": "spsc-2023",
+    "categoryId": "SPSC",
+    "year": 2023,
+    "titleSd": "SPSC اسڪريننگ ٽيسٽ حل ٿيل پيپر 2023",
+    "titleEn": "SPSC Screening Test Solved Paper 2023",
+    "totalMcqs": 50
+  },
+  {
+    "id": "police-2023",
+    "categoryId": "SINDH_POLICE",
+    "year": 2023,
+    "titleSd": "سنڌ پوليس ڪانسٽيبل حل ٿيل پيپر 2023",
+    "titleEn": "Sindh Police Constable Solved Paper 2023",
+    "totalMcqs": 100
+  },
+  {
+    "id": "teaching-2022",
+    "categoryId": "TEACHING",
+    "year": 2022,
+    "titleSd": "PST / JEST ٽيچنگ پيپر 2022",
+    "titleEn": "PST / JEST Teaching Exam Paper 2022",
+    "totalMcqs": 100
+  },
+  {
+    "id": "iba-2024",
+    "categoryId": "IBA_SUKKUR",
+    "year": 2024,
+    "titleSd": "IBA سکر انٽري ٽيسٽ حل ٿيل پيپر 2024",
+    "titleEn": "IBA Sukkur Screening Paper 2024",
+    "totalMcqs": 60
+  }
+]

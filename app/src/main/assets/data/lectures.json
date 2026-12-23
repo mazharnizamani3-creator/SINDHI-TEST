@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "subjectId": "SINDHI",
+    "titleSd": "سنڌي گرامر ۽ شاهه لطيف جا اهم سوال",
+    "titleEn": "Sindhi Grammar & Shah Latif Key Concepts",
+    "teacherName": "Sindh Test Academy",
+    "duration": "18:45",
+    "youtubeUrl": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+    "descriptionSd": "STS ۽ ٽيچنگ (PST/JEST) امتحان لاءِ سنڌي گرامر، ضد، مترادف ۽ ادب جي مڪمل رهنمائي.",
+    "descriptionEn": "Complete guide to Sindhi grammar, antonyms, synonyms, and literature for STS & PST/JEST exams."
+  },
+  {
+    "id": 2,
+    "subjectId": "GENERAL_KNOWLEDGE",
+    "titleSd": "پاڪستان ۽ دنيا جي جنرل نالج (Top 50 MCQs)",
+    "titleEn": "Pakistan & World General Knowledge Top MCQs",
+    "teacherName": "SPSC Prep Hub",
+    "duration": "24:10",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ScMzIvxBSi4",
+    "descriptionSd": "SPSC، سنڌ پوليس ۽ IBA سکر ٽيسٽن ۾ بار بار ايندڙ جنرل نالج جا اهم سوال.",
+    "descriptionEn": "Most repeated General Knowledge MCQs in SPSC, Sindh Police, and IBA Sukkur tests."
+  },
+  {
+    "id": 3,
+    "subjectId": "ENGLISH",
+    "titleSd": "English Prepositions ۽ Grammar جا آسان اصول",
+    "titleEn": "English Prepositions & Tenses Made Easy",
+    "teacherName": "Learn English Sindh",
+    "duration": "16:20",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ysz5S6PUM-U",
+    "descriptionSd": "مقابلي جي امتحانن لاءِ Prepositions، Active/Passive Voice ۽ Synonyms جو آسان طريقو.",
+    "descriptionEn": "Simple rules for prepositions, active/passive voice, and vocabulary for competitive exams."
+  },
+  {
+    "id": 4,
+    "subjectId": "MATHEMATICS",
+    "titleSd": "Percentage ۽ Algebra جا تيز شارٽ ٽرڪس",
+    "titleEn": "Percentage & Algebra Fast Exam Tricks",
+    "teacherName": "IBA Sukkur Math Lab",
+    "duration": "21:05",
+    "youtubeUrl": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "descriptionSd": "ٽائيم بچائڻ لاءِ فيصد، تناسب ۽ بنيادي الجبرا حل ڪرڻ جا عملي فارمولا.",
+    "descriptionEn": "Practical shortcuts to solve percentage, ratio, and basic algebra under exam time limits."
+  },
+  {
+    "id": 5,
+    "subjectId": "COMPUTER",
+    "titleSd": "ڪمپيوٽر بنيادي معلومات (CPU, RAM, Shortcuts)",
+    "titleEn": "Computer Basics: Memory, Hardware & Shortcuts",
+    "teacherName": "Sindh IT Mentor",
+    "duration": "15:30",
+    "youtubeUrl": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+    "descriptionSd": "ان پٽ/آئوٽ پٽ ڊوائسز، ميموري جا قسم ۽ MS Office جا ضروري شارٽ ڪٽ.",
+    "descriptionEn": "Input/output devices, RAM vs ROM, and essential MS Office keyboard shortcuts."
+  }
+]

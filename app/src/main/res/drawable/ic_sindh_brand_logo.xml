@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="112dp"
+    android:viewportWidth="140"
+    android:viewportHeight="112">
+    <!-- Radiant subtle glow behind star -->
+    <path
+        android:fillColor="#26F7D154"
+        android:pathData="M70,2 A24,24 0 1,0 70,50 A24,24 0 1,0 70,2 Z" />
+    <!-- Five-point golden star -->
+    <path
+        android:fillColor="#F7D154"
+        android:pathData="M70,6 L74.2,17.2 L86.2,17.8 L76.8,25.3 L80,36.8 L70,30.1 L60,36.8 L63.2,25.3 L53.8,17.8 L65.8,17.2 Z" />
+    <!-- Fountain pen nib -->
+    <path
+        android:fillColor="#E9BA35"
+        android:pathData="M70,32 L81,53 L75.5,73 L64.5,73 L59,53 Z" />
+    <path
+        android:fillColor="#FDE58A"
+        android:pathData="M70,32 L70,73 L64.5,73 L59,53 Z" />
+    <path
+        android:strokeWidth="1.8"
+        android:strokeColor="#084C28"
+        android:pathData="M70,34 L70,56" />
+    <path
+        android:fillColor="#084C28"
+        android:pathData="M70,54.5 A3.5,3.5 0 1,0 70,61.5 A3.5,3.5 0 1,0 70,54.5 Z" />
+    <!-- Open book left page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,49 C40,46.5 55,52 67,63 L67,87 C55,77 40,72 24,74 Z" />
+    <path
+        android:fillColor="#E8F0EB"
+        android:pathData="M31,56 C42,54.5 53,58 63,66 L63,82 C53,74 42,70 31,71 Z" />
+    <!-- Open book right page -->
+    <path
+        android:fillColor="#F7FAF8"
+        android:pathData="M116,49 C100,46.5 85,52 73,63 L73,87 C85,77 100,72 116,74 Z" />
+    <path
+        android:fillColor="#E3ECE6"
+        android:pathData="M109,56 C98,54.5 87,58 77,66 L77,82 C87,74 98,70 109,71 Z" />
+    <!-- Golden lower book ribbon / spine -->
+    <path
+        android:fillColor="#F5C542"
+        android:pathData="M18,76.5 C38,74 56,80 70,93 C84,80 102,74 122,76.5 L118,86 C100,83 84,89 70,103 C56,89 40,83 22,86 Z" />
+    <path
+        android:fillColor="#D99B16"
+        android:pathData="M70,93 C84,80 102,74 122,76.5 L118,86 C100,83 84,89 70,103 Z" />
+</vector>
